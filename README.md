@@ -1,4 +1,42 @@
 # LFR
-I am trying to make an Line Following Robot for a Compition. I want it to be really fast. I am gonna use the best components.
-I will be using couple of different components, IR sensor array, etc.
-You can refer to the connections and details of the components in lfr_build_guide.
+I am trying to make an Line Following Robot for a Compition (Technoxian). I want it to be really fast. I am gonna use the best components.
+
+It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
+
+![LFR](images/LFR.jpg)
+
+## Whats in here
+
+- `code/` - all the arduino codes
+  - `lfr_pid` - main PID line following code
+  - `lfr_phone` - same thing but i can change kp, kd and speed from my phone over bluetooth
+  - `lfr_check` - phone version + motor check, to test if everything is working
+  - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked
+- `docs/` - build guide, parts and connections pdf, and the parts list with prices
+- `pcb/` - my kicad project and gerber files for a pcb (a square one and one in robot shape). Havent ordered it yet, right now its on perfboard
+- `3d/` - stl file
+- `images/` - photos of the build
+- `videos/` - motor tests, first track test and a timelapse
+
+## Connections
+You can refer to the connections and details of the components in the build guide and parts and connections pdf in `docs/`.
+
+Main ones:
+- Motor driver: AIN1 D18, AIN2 D19, PWMA D5, BIN1 RX2, BIN2 TX2, PWMB D4, STBY D23
+- Sensor IR (led on) pin goes to D22
+- Battery goes through a switch, then to the motor driver VM and a mini 360 buck set to 5V for the ESP32
+
+## How to use
+1. Upload the code with arduino ide (ESP32 board).
+2. When it turns on the led blinks for 5 sec, move the sensor over the black line and white during this so it calibrates.
+3. Press the BOOT button to start.
+4. For the phone codes connect to "LFR-PID" in a bluetooth serial app and send stuff like `kp 60`, `kd 0.3`, `base 50`, `go`, `stop`, `cal`.
+
+## Progress
+- [x] Parts bought
+- [x] Perfboard soldered
+- [x] Motors working
+- [x] First test on track
+- [ ] PID tuning (still doing)
+- [ ] PCB
+- [ ] Make it faster
