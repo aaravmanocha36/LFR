@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" font-family="Arial, sans-serif" font-size="13">
+<rect width="1000" height="730" fill="white"/>
+<text x="30" y="40" font-size="22" font-weight="bold">LFR wiring diagram</text>
+<text x="30" y="62" fill="#555">ESP32 + QTR-8RC + TB6612FNG + 2S LiPo</text>
+<rect x="60" y="150" width="140" height="360" fill="#f4f4f4" stroke="black" stroke-width="2" rx="6"/>
+<text x="130.0" y="142" text-anchor="middle" font-weight="bold" font-size="15">QTR-8RC sensor</text>
+<rect x="400" y="150" width="180" height="360" fill="#f4f4f4" stroke="black" stroke-width="2" rx="6"/>
+<text x="490.0" y="142" text-anchor="middle" font-weight="bold" font-size="15">ESP32</text>
+<text x="490" y="334" text-anchor="middle" fill="#999" font-size="20">ESP32</text>
+<path d="M200 190 H400" fill="none" stroke="#000" stroke-width="2"/>
+<text x="190" y="194" text-anchor="end" fill="black" >GND</text>
+<text x="410" y="194" text-anchor="start" fill="black" >GND</text>
+<circle cx="200" cy="190" r="4" fill="#000"/>
+<circle cx="400" cy="190" r="4" fill="#000"/>
+<path d="M200 220 H400" fill="none" stroke="#e08000" stroke-width="2"/>
+<text x="190" y="224" text-anchor="end" fill="black" >IR</text>
+<text x="410" y="224" text-anchor="start" fill="black" >D22</text>
+<circle cx="200" cy="220" r="4" fill="#e08000"/>
+<circle cx="400" cy="220" r="4" fill="#e08000"/>
+<path d="M200 250 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="254" text-anchor="end" fill="black" >D1</text>
+<text x="410" y="254" text-anchor="start" fill="black" >D13</text>
+<circle cx="200" cy="250" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="250" r="4" fill="#1a5fd0"/>
+<path d="M200 280 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="284" text-anchor="end" fill="black" >D2</text>
+<text x="410" y="284" text-anchor="start" fill="black" >D14</text>
+<circle cx="200" cy="280" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="280" r="4" fill="#1a5fd0"/>
+<path d="M200 310 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="314" text-anchor="end" fill="black" >D3</text>
+<text x="410" y="314" text-anchor="start" fill="black" >D27</text>
+<circle cx="200" cy="310" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="310" r="4" fill="#1a5fd0"/>
+<path d="M200 340 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="344" text-anchor="end" fill="black" >D4</text>
+<text x="410" y="344" text-anchor="start" fill="black" >D26</text>
+<circle cx="200" cy="340" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="340" r="4" fill="#1a5fd0"/>
+<path d="M200 370 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="374" text-anchor="end" fill="black" >D5</text>
+<text x="410" y="374" text-anchor="start" fill="black" >D25</text>
+<circle cx="200" cy="370" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="370" r="4" fill="#1a5fd0"/>
+<path d="M200 400 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="404" text-anchor="end" fill="black" >D6</text>
+<text x="410" y="404" text-anchor="start" fill="black" >D33</text>
+<circle cx="200" cy="400" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="400" r="4" fill="#1a5fd0"/>
+<path d="M200 430 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="434" text-anchor="end" fill="black" >D7</text>
+<text x="410" y="434" text-anchor="start" fill="black" >D32</text>
+<circle cx="200" cy="430" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="430" r="4" fill="#1a5fd0"/>
+<path d="M200 460 H400" fill="none" stroke="#1a5fd0" stroke-width="2"/>
+<text x="190" y="464" text-anchor="end" fill="black" >D8</text>
+<text x="410" y="464" text-anchor="start" fill="black" >D34</text>
+<circle cx="200" cy="460" r="4" fill="#1a5fd0"/>
+<circle cx="400" cy="460" r="4" fill="#1a5fd0"/>
+<path d="M200 490 H400" fill="none" stroke="#d00" stroke-width="2"/>
+<text x="190" y="494" text-anchor="end" fill="black" >VCC</text>
+<text x="410" y="494" text-anchor="start" fill="black" >3V3</text>
+<circle cx="200" cy="490" r="4" fill="#d00"/>
+<circle cx="400" cy="490" r="4" fill="#d00"/>
+<rect x="700" y="150" width="150" height="250" fill="#f4f4f4" stroke="black" stroke-width="2" rx="6"/>
+<text x="775.0" y="142" text-anchor="middle" font-weight="bold" font-size="15">TB6612FNG</text>
+<path d="M580 190 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="194" text-anchor="end" fill="black" >D18</text>
+<text x="710" y="194" text-anchor="start" fill="black" >AIN1</text>
+<circle cx="580" cy="190" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="190" r="4" fill="#0a8a3a"/>
+<path d="M580 220 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="224" text-anchor="end" fill="black" >D19</text>
+<text x="710" y="224" text-anchor="start" fill="black" >AIN2</text>
+<circle cx="580" cy="220" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="220" r="4" fill="#0a8a3a"/>
+<path d="M580 250 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="254" text-anchor="end" fill="black" >D5</text>
+<text x="710" y="254" text-anchor="start" fill="black" >PWMA</text>
+<circle cx="580" cy="250" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="250" r="4" fill="#0a8a3a"/>
+<path d="M580 280 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="284" text-anchor="end" fill="black" >RX2 (16)</text>
+<text x="710" y="284" text-anchor="start" fill="black" >BIN1</text>
+<circle cx="580" cy="280" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="280" r="4" fill="#0a8a3a"/>
+<path d="M580 310 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="314" text-anchor="end" fill="black" >TX2 (17)</text>
+<text x="710" y="314" text-anchor="start" fill="black" >BIN2</text>
+<circle cx="580" cy="310" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="310" r="4" fill="#0a8a3a"/>
+<path d="M580 340 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="344" text-anchor="end" fill="black" >D4</text>
+<text x="710" y="344" text-anchor="start" fill="black" >PWMB</text>
+<circle cx="580" cy="340" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="340" r="4" fill="#0a8a3a"/>
+<path d="M580 370 H700" fill="none" stroke="#0a8a3a" stroke-width="2"/>
+<text x="570" y="374" text-anchor="end" fill="black" >D23</text>
+<text x="710" y="374" text-anchor="start" fill="black" >STBY</text>
+<circle cx="580" cy="370" r="4" fill="#0a8a3a"/>
+<circle cx="700" cy="370" r="4" fill="#0a8a3a"/>
+<text x="840" y="204" text-anchor="end" fill="black" >A01</text>
+<text x="840" y="234" text-anchor="end" fill="black" >A02</text>
+<path d="M850 200 H880 V205 H912" fill="none" stroke="#7a3" stroke-width="2"/>
+<path d="M850 230 H880 V225 H912" fill="none" stroke="#7a3" stroke-width="2"/>
+<circle cx="942" cy="215" r="30" fill="#ddd" stroke="black" stroke-width="2"/>
+<text x="942" y="219" text-anchor="middle" fill="black" font-size="18" font-weight="bold">M</text>
+<text x="942" y="264" text-anchor="middle" fill="black" >Left motor</text>
+<text x="840" y="304" text-anchor="end" fill="black" >B01</text>
+<text x="840" y="334" text-anchor="end" fill="black" >B02</text>
+<path d="M850 300 H880 V305 H912" fill="none" stroke="#7a3" stroke-width="2"/>
+<path d="M850 330 H880 V325 H912" fill="none" stroke="#7a3" stroke-width="2"/>
+<circle cx="942" cy="315" r="30" fill="#ddd" stroke="black" stroke-width="2"/>
+<text x="942" y="319" text-anchor="middle" fill="black" font-size="18" font-weight="bold">M</text>
+<text x="942" y="364" text-anchor="middle" fill="black" >Right motor</text>
+<text x="720" y="392" text-anchor="middle" fill="black" font-size="11">VM</text>
+<circle cx="720" cy="400" r="4" fill="black"/>
+<text x="770" y="392" text-anchor="middle" fill="black" font-size="11">VCC</text>
+<circle cx="770" cy="400" r="4" fill="black"/>
+<text x="820" y="392" text-anchor="middle" fill="black" font-size="11">GND</text>
+<circle cx="820" cy="400" r="4" fill="black"/>
+<path d="M770 400 V430" fill="none" stroke="#d00" stroke-width="2"/>
+<text x="770" y="449" text-anchor="middle" fill="#d00" >3V3</text>
+<path d="M820 400 V430" fill="none" stroke="#000" stroke-width="2"/>
+<text x="820" y="449" text-anchor="middle" fill="black" >GND</text>
+<text x="470" y="502" text-anchor="middle" fill="black" >VIN</text>
+<text x="530" y="502" text-anchor="middle" fill="black" >GND</text>
+<text x="570" y="474" text-anchor="end" fill="black" >D2</text>
+<circle cx="580" cy="470" r="4" fill="black"/>
+<path d="M580 470 H610" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="610" y="463" width="36" height="14" fill="white" stroke="black"/>
+<text x="628" y="458" text-anchor="middle" fill="black" font-size="11">330Ω</text>
+<path d="M646 470 H660" fill="none" stroke="#000" stroke-width="2"/>
+<text x="664" y="474" text-anchor="start" fill="black" font-size="12">LED</text>
+<rect x="60" y="590" width="130" height="80" fill="#f4f4f4" stroke="black" stroke-width="2" rx="6"/>
+<text x="125.0" y="582" text-anchor="middle" font-weight="bold" font-size="15">Battery</text>
+<text x="125" y="636" text-anchor="middle" fill="black" >2S LiPo 7.4V</text>
+<text x="180" y="619" text-anchor="end" fill="#d00" font-weight="bold">+</text>
+<text x="180" y="654" text-anchor="end" fill="black" font-weight="bold">−</text>
+<rect x="400" y="590" width="150" height="80" fill="#f4f4f4" stroke="black" stroke-width="2" rx="6"/>
+<text x="475.0" y="582" text-anchor="middle" font-weight="bold" font-size="15"></text>
+<text x="475" y="642" text-anchor="middle" fill="black" font-weight="bold">Mini-360</text>
+<text x="475" y="659" text-anchor="middle" fill="black" font-size="11">set to 5V</text>
+<text x="410" y="619" text-anchor="start" fill="black" font-size="11">IN+</text>
+<text x="410" y="654" text-anchor="start" fill="black" font-size="11">IN−</text>
+<text x="470" y="607" text-anchor="middle" fill="black" font-size="10">OUT+</text>
+<text x="530" y="607" text-anchor="middle" fill="black" font-size="10">OUT−</text>
+<path d="M190 615 H260" fill="none" stroke="#d00" stroke-width="2"/>
+<path d="M320 615 H400" fill="none" stroke="#d00" stroke-width="2"/>
+<circle cx="260" cy="615" r="5" fill="white" stroke="black" stroke-width="2"/><circle cx="320" cy="615" r="5" fill="white" stroke="black" stroke-width="2"/>
+<path d="M263 612 L314 596" fill="none" stroke="#000" stroke-width="3"/>
+<text x="290" y="584" text-anchor="middle" fill="black" >switch</text>
+<circle cx="350" cy="615" r="4" fill="#d00"/>
+<path d="M350 615 V642 A8 8 0 0 1 350 658 V705 H720 V400" fill="none" stroke="#d00" stroke-width="2"/>
+<text x="560" y="724" text-anchor="middle" fill="#d00" font-size="12">battery 7.4V → driver VM (motor power)</text>
+<path d="M190 650 H400" fill="none" stroke="#000" stroke-width="2"/>
+<text x="295" y="669" text-anchor="middle" fill="black" font-size="11">GND</text>
+<path d="M470 590 V510" fill="none" stroke="#d00" stroke-width="2"/>
+<path d="M530 590 V510" fill="none" stroke="#000" stroke-width="2"/>
+<circle cx="470" cy="510" r="4" fill="#d00"/>
+<circle cx="530" cy="510" r="4" fill="#000"/>
+<text x="462" y="554" text-anchor="end" fill="#d00" font-size="12">5V</text>
+<rect x="760" y="540" width="225" height="150" fill="#fffbe6" stroke="#bba" rx="6"/>
+<text x="772" y="566" text-anchor="start" fill="black" font-size="12" font-weight="bold">Notes:</text>
+<text x="772" y="585" text-anchor="start" fill="black" font-size="12">- all GNDs are connected together</text>
+<text x="772" y="604" text-anchor="start" fill="black" font-size="12">- sensor VCC goes to 3V3 not 5V</text>
+<text x="772" y="623" text-anchor="start" fill="black" font-size="12">- set Mini-360 to 5V first</text>
+<text x="772" y="642" text-anchor="start" fill="black" font-size="12">&#160;&#160;before plugging in ESP32</text>
+<text x="772" y="661" text-anchor="start" fill="black" font-size="12">- BOOT button = start / stop</text>
+<text x="772" y="680" text-anchor="start" fill="black" font-size="12">- D1-D8 pins same as in code</text>
+</svg>
