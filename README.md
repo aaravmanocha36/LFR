@@ -12,11 +12,15 @@ It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FN
   - `lfr_phone` - same thing but i can change kp, kd and speed from my phone over bluetooth
   - `lfr_check` - phone version + motor check, to test if everything is working
   - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked
-- `docs/` - build guide, parts and connections pdf, and the parts list with prices
+- `BOM.csv` - parts list with prices
+- `docs/` - build guide and parts and connections pdf
 - `pcb/` - my kicad project and gerber files for a pcb (a square one and one in robot shape). Havent ordered it yet, right now its on perfboard
 - `3d/` - stl file
 - `images/` - photos of the build
 - `videos/` - motor tests, first track test and a timelapse
+
+## Parts (BOM)
+Full parts list with prices is in [BOM.csv](BOM.csv). Total cost was around Rs 2045 (plus some small stuff like switch, perfboard, headers and screws).
 
 ## Connections
 You can refer to the connections and details of the components in the build guide and parts and connections pdf in `docs/`.

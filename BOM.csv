@@ -1,0 +1,15 @@
+No.,Component,Description,Qty,Price (INR)
+1,ESP32,30 pin dev board (main controller),1,425
+2,QTR-8RC IR array,8 sensor line sensor,1,250
+3,N20 motor,6V 500 RPM metal gear motor,2,450
+4,N20 U-mounting brackets,plastic with screws,2,80
+5,N20 wheels,silicone D-shaft wheels,2,140
+6,TB6612FNG,dual motor driver module,1,200
+7,Mini-360 buck converter,DC-DC step down (set to 5V for ESP32),1,100
+8,LiPo battery,2S 7.4V,1,350
+9,Ball caster,12mm mini metal ball caster,1,50
+10,Slide switch,SS12D00 power switch,1,
+11,Perfboard,about 9 x 15 cm (used as chassis),1,
+12,Female headers + jumper wires,for ESP32 / driver / sensor,1 set,
+13,M2 screws and nuts,for motor brackets and sensor,1 set,
+,,,Total,2045
