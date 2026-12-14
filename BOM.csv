@@ -1,13 +1,13 @@
-No.,Component,Description,Qty,Price (INR)
-1,ESP32,30 pin dev board (main controller),1,425
-2,QTR-8RC IR array,8 sensor line sensor,1,250
-3,N20 motor,6V 500 RPM metal gear motor,2,450
-4,N20 U-mounting brackets,plastic with screws,2,80
-5,N20 wheels,silicone D-shaft wheels,2,150
-6,TB6612FNG,dual motor driver module,1,200
-7,Mini-360 buck converter,DC-DC step down (set to 5V for ESP32),1,100
-8,LiPo battery,2S 7.4V,1,1000
-9,Ball caster,12mm mini metal ball caster,1,50
-10,Perfboard,about 9 x 15 cm (used as chassis),1,300
-11,Misc,"switch, screws, nuts, wires, headers",1 set,200
-,,,Total,3205
+No.,Component,Description,Qty,Price (INR),Link
+1,ESP32,30 pin dev board (main controller),1,425,https://robocraze.com/products/esp32-development-board-with-cp2102-wifi-bluetooth-dual-core-30-pin
+2,QTR-8RC IR array,8 sensor line sensor,1,250,https://www.pololu.com/product/961
+3,N20 motor,6V 500 RPM metal gear motor,2,450,https://roboticsdna.in/?p=173623
+4,N20 U-mounting brackets,plastic with screws,2,80,https://robu.in/?s=N20+mounting+bracket
+5,N20 wheels,silicone D-shaft wheels,2,150,https://probots.co.in/silicone-tire-wheel-for-n20-motor.html
+6,TB6612FNG,dual motor driver module,1,200,https://robu.in/?p=43846
+7,Mini-360 buck converter,DC-DC step down (set to 5V for ESP32),1,100,https://robu.in/?p=790469
+8,LiPo battery,2S 7.4V,1,1000,https://robu.in/?s=2S+7.4V+lipo+battery
+9,Ball caster,12mm mini metal ball caster,1,50,https://robu.in/?p=1165460
+10,Perfboard,about 9 x 15 cm (used as chassis),1,300,https://robu.in/?s=perfboard
+11,Misc,"switch, screws, nuts, wires, headers",1 set,200,
+,,,Total,3205,
