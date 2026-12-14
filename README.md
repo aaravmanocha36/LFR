@@ -1,4 +1,4 @@
-# LFR Help of ai is used in orderto do the boring part!!!
+# LFR (Help of ai is used in orderto do the boring part!!!)
 I am trying to make an Line Following Robot for a Compition (Technoxian). I want it to be really fast. I am gonna use the best components.
 
 It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
