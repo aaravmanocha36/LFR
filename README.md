@@ -22,6 +22,8 @@ It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FN
 ## Parts (BOM)
 Full parts list with prices is in [BOM.csv](BOM.csv). Total cost was around Rs 3205.
 
+> Note: The BOM table, including the component purchase links, was put together with help from Claude (an AI assistant). Prices and links are indicative for the Indian market - please check current price, specs and availability before ordering.
+
 ## Connections
 ![wiring diagram](docs/wiring_diagram.svg)
 
