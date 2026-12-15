@@ -1,17 +1,19 @@
-# LFR (Help of ai is used in orderto do the boring part!!!)
+# LFR (Help of ai is used in order to do the boring part!!!)
+Disclamer- Ai usage-
+So i used AI to decide which parts should i use for lfr and then for connections diagram and fie. I also used Ai to make BOM.csv but other things like hardware, code, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging, Readme file and much more designing for imaging is done by me.
 I am trying to make an Line Following Robot for a Compition (Technoxian). I want it to be really fast. I am gonna use the best components.
 
 It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
 
 ![LFR](images/LFR.jpg)
 
-## Whats in here
+ Whats in here
 
 - `code/` - all the arduino codes
   - `lfr_pid` - main PID line following code
   - `lfr_phone` - same thing but i can change kp, kd and speed from my phone over bluetooth
   - `lfr_check` - phone version + motor check, to test if everything is working
-  - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked
+  - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked (update I got a new IR sensor)
 - `BOM.csv` - parts list with prices
 - `docs/` - build guide, parts and connections pdf and wiring diagram
 - `pcb/` - my kicad project and gerber files for a pcb (a square one and one in robot shape). Havent ordered it yet, right now its on perfboard
@@ -19,13 +21,13 @@ It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FN
 - `images/` - photos of the build
 - `videos/` - motor tests, first track test and a timelapse
 
-## Parts (BOM)
+ Parts (BOM)
 Full parts list with prices is in [BOM.csv](BOM.csv). Total cost was around Rs 3205.
 
 > Note: The BOM table, including the component purchase links, was put together with help from Claude (an AI assistant). Prices and links are indicative for the Indian market - please check current price, specs and availability before ordering.
 
-## Connections
-![wiring diagram](docs/wiring_diagram.svg)
+Connections
+[wiring diagram](docs/wiring_diagram.svg)
 
 You can refer to the connections and details of the components in the build guide and parts and connections pdf in `docs/`.
 
@@ -41,10 +43,11 @@ Main ones:
 4. For the phone codes connect to "LFR-PID" in a bluetooth serial app and send stuff like `kp 60`, `kd 0.3`, `base 50`, `go`, `stop`, `cal`.
 
 ## Progress
-- [x] Parts bought
-- [x] Perfboard soldered
-- [x] Motors working
-- [x] First test on track
-- [ ] PID tuning (still doing)
-- [ ] PCB
-- [ ] Make it faster
+-  Parts bought
+-  Perfboard soldered
+-  Motors working
+-  First test on track
+-  Soldering new IR sensor
+-  PID tuning (still doing)
+- Will see later if I wanna do it PCB
+- Speed is never enough will definitely make it faster.
