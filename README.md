@@ -11,6 +11,7 @@ It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FN
 
 - `code/` - all the arduino codes
   - `lfr_pid` - main PID line following code
+  - `lfr_pid_v2` - new PID code for the analog IR array, spins both wheels for 2 sec after calibrating
   - `lfr_phone` - same thing but i can change kp, kd and speed from my phone over bluetooth
   - `lfr_check` - phone version + motor check, to test if everything is working
   - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked (update I got a new IR sensor)
