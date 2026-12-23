@@ -16,7 +16,7 @@ It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FN
   - `lfr_check` - phone version + motor check, to test if everything is working
   - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked (update I got a new IR sensor)
 - `BOM.csv` - parts list with prices
-- `docs/` - build guide, parts and connections pdf and wiring diagram
+- `docs/` - build guide, parts and connections pdf
 - `pcb/` - my kicad project and gerber files for a pcb (a square one and one in robot shape). Havent ordered it yet, right now its on perfboard
 - `3d/` - stl file
 - `images/` - photos of the build
@@ -28,8 +28,6 @@ Full parts list with prices is in [BOM.csv](BOM.csv). Total cost was around Rs 3
 > Note: The BOM table, including the component purchase links, was put together with help from Claude (an AI assistant). Prices and links are indicative for the Indian market - please check current price, specs and availability before ordering.
 
 Connections
-[wiring diagram](docs/wiring_diagram.svg)
-
 You can refer to the connections and details of the components in the build guide and parts and connections pdf in `docs/`.
 
 Main ones:
