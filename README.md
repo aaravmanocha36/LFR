@@ -1,6 +1,6 @@
 # LFR (Help of ai is used in order to do the boring part!!!)
 Disclamer- Ai usage-
-So i used AI to decide which parts should i use for lfr and then for connections diagram and fie. I also used Ai to make BOM.csv but other things like hardware, code, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging, Readme file and much more designing for imaging is done by me.
+So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv but other things like hardware, code, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging, Readme file and much more designing for imaging is done by me.
 I am trying to make an Line Following Robot for a Compition (Technoxian). I want it to be really fast. I am gonna use the best components.
 
 It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
