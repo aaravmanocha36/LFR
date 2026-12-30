@@ -1,7 +1,7 @@
 # Line Following Robot (LFR)
 
 Disclamer- Ai usage-
-So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv, the wiring diagram, the code, the gerber files and to help with the Readme file but other things like hardware, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging and much more designing for imaging is done by me.
+So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv, the wiring diagram, the gerber files and to help with the Readme file but other things like hardware, imges obvously, 3d cad designing for imaging , soldering, wiring connections, debugging and much more designing for imaging is done by me.
 
 A small robot that follows a black line on a white track. I am 15 and I am building it for a competition called Technoxian, so I want it to be really fast.
 
