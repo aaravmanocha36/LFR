@@ -28,7 +28,7 @@ Total cost was around Rs 3205. Links are in [BOM.csv](BOM.csv).
 | Part | Qty | Price (Rs) |
 |---|---|---|
 | ESP32 30 pin board | 1 | 425 |
-| 8 sensor analog IR array | 1 | 250 |
+| 8 sensor analog IR array (QTR-8A style) | 1 | 250 |
 | N20 motor 6V 500rpm | 2 | 450 |
 | N20 brackets | 2 | 80 |
 | N20 wheels | 2 | 150 |

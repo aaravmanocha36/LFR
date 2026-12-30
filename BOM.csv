@@ -1,6 +1,6 @@
 No.,Component,Description,Qty,Price (INR),Link
 1,ESP32,30 pin dev board (main controller),1,425,https://robocraze.com/products/esp32-development-board-with-cp2102-wifi-bluetooth-dual-core-30-pin
-2,8 channel analog IR array,"line sensor, pins GND IR D1-D8 VCC",1,250,
+2,QTR-8A style analog IR array,"8 channel line sensor, red board, pins GND IR D1-D8 VCC",1,250,
 3,N20 motor,6V 500 RPM metal gear motor,2,450,https://roboticsdna.in/?p=173623
 4,N20 U-mounting brackets,plastic with screws,2,80,https://robu.in/?s=N20+mounting+bracket
 5,N20 wheels,silicone D-shaft wheels,2,150,https://probots.co.in/silicone-tire-wheel-for-n20-motor.html
