@@ -1,52 +1,94 @@
-# LFR (Help of ai is used in order to do the boring part!!!)
-Disclamer- Ai usage-
-So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv but other things like hardware, code, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging, Readme file and much more designing for imaging is done by me.
-I am trying to make an Line Following Robot for a Compition (Technoxian). I want it to be really fast. I am gonna use the best components.
+# Line Following Robot (LFR)
 
-It uses an ESP32, a QTR-8RC 8 sensor IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
+Disclamer- Ai usage-
+So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv, the wiring diagram, the code, the gerber files and to help with the Readme file but other things like hardware, imges obv, 3d cad designing for imaging , soldering, wiring connections, debugging and much more designing for imaging is done by me.
+
+A small robot that follows a black line on a white track. I am 15 and I am building it for a competition called Technoxian, so I want it to be really fast.
+
+It uses an ESP32, an 8 sensor analog IR array, two N20 500rpm motors, a TB6612FNG motor driver and a 2S lipo. The whole thing is built on a perfboard which is also the chassis.
 
 ![LFR](images/LFR.jpg)
 
- Whats in here
+**Test videos:** see the [videos](videos/) folder
 
-- `code/` - all the arduino codes
-  - `lfr_pid` - main PID line following code
-  - `lfr_pid_v2` - new PID code for the analog IR array, spins both wheels for 2 sec after calibrating
-  - `lfr_phone` - same thing but i can change kp, kd and speed from my phone over bluetooth
-  - `lfr_check` - phone version + motor check, to test if everything is working
-  - `lfr_phone_7sensor` - 7 sensor version because one of my sensors (D1) cracked (update I got a new IR sensor)
-- `BOM.csv` - parts list with prices
+## How it works
+1. The 8 IR sensors at the front look at the floor. Black and white give different readings.
+2. The ESP32 uses the readings to find out how far the line is from the middle.
+3. PID code changes the speed of the left and right motor to bring the robot back on the line.
+4. If the line goes missing, it turns to search for it, and stops if it still can't find it.
+
+## Photos
+| Top | Bottom | On the track |
+|---|---|---|
+| ![top](images/LFR-1.jpg) | ![bottom](images/LFR%20upside%20down.jpg) | ![track](images/LFR%20on%20track-1.jpg) |
+
+## Parts
+Total cost was around Rs 3205. Links are in [BOM.csv](BOM.csv).
+
+| Part | Qty | Price (Rs) |
+|---|---|---|
+| ESP32 30 pin board | 1 | 425 |
+| 8 sensor IR array | 1 | 250 |
+| N20 motor 6V 500rpm | 2 | 450 |
+| N20 brackets | 2 | 80 |
+| N20 wheels | 2 | 150 |
+| TB6612FNG motor driver | 1 | 200 |
+| Mini-360 buck converter | 1 | 100 |
+| 2S 7.4V lipo | 1 | 1000 |
+| Ball caster | 1 | 50 |
+| Perfboard (about 9 x 15 cm) | 1 | 300 |
+| Switch, screws, wires, headers | 1 set | 200 |
+
+## Wiring
+![wiring diagram](Wiring%20diagram.png)
+
+| From | ESP32 pin |
+|---|---|
+| Sensor D1 to D8 | D13, D14, D27, D26, D25, D33, D32, D34 |
+| Sensor IR | D22 |
+| AIN1, AIN2, PWMA (left motor) | D18, D19, D5 |
+| BIN1, BIN2, PWMB (right motor) | RX2, TX2, D4 |
+| STBY | D23 |
+
+- The battery goes through the switch, then to VM on the motor driver and to the Mini-360.
+- Set the Mini-360 to 5V **before** connecting it to VIN on the ESP32.
+- The sensor and the driver VCC run on 3V3. All the GNDs are joined together.
+
+## How to build it
+1. Solder female headers on the perfboard for the ESP32 and motor driver.
+2. Fix the motors, wheels and ball caster under the board.
+3. Fix the sensor array in front, close to the floor and not tilted.
+4. Do the wiring from the table above and check for shorts before connecting the battery.
+
+There is more detail in the pdfs in [docs/](docs/).
+
+## How to run it
+1. Install the Arduino IDE and add the ESP32 board package. No extra libraries are needed.
+2. Open `code/lfr_pid_v2/lfr_pid_v2.ino`, select "ESP32 Dev Module" and upload.
+3. Turn it on. The LED blinks for 5 sec, move the sensor over the black line and the white part in this time.
+4. Hold the robot up. If calibration worked, both wheels spin for 2 sec and the LED stays on.
+5. Put it on the line and press BOOT to start. Press BOOT again to stop.
+
+To tune it from a phone, connect to "LFR-PID" in a bluetooth serial app and send `kp 65`, `kd 0.3`, `base 90`, `go`, `stop` or `cal`.
+
+## Whats in here
+- `code/` - `lfr_pid_v2` is the newest one, the others are older versions and tests
 - `docs/` - build guide, parts and connections pdf
-- `pcb/` - my kicad project and gerber files for a pcb (a square one and one in robot shape). Havent ordered it yet, right now its on perfboard
+- `pcb/` - my kicad project and gerber files (not ordered yet)
 - `3d/` - stl file
-- `images/` - photos of the build
-- `videos/` - motor tests, first track test and a timelapse
+- `images/` and `videos/` - photos, motor tests, first track test and a timelapse
 
- Parts (BOM)
-Full parts list with prices is in [BOM.csv](BOM.csv). Total cost was around Rs 3205.
-
-> Note: The BOM table, including the component purchase links, was put together with help from Claude (an AI assistant). Prices and links are indicative for the Indian market - please check current price, specs and availability before ordering.
-
-Connections
-You can refer to the connections and details of the components in the build guide and parts and connections pdf in `docs/`.
-
-Main ones:
-- Motor driver: AIN1 D18, AIN2 D19, PWMA D5, BIN1 RX2, BIN2 TX2, PWMB D4, STBY D23
-- Sensor IR (led on) pin goes to D22
-- Battery goes through a switch, then to the motor driver VM and a mini 360 buck set to 5V for the ESP32
-
-## How to use
-1. Upload the code with arduino ide (ESP32 board).
-2. When it turns on the led blinks for 5 sec, move the sensor over the black line and white during this so it calibrates.
-3. Press the BOOT button to start.
-4. For the phone codes connect to "LFR-PID" in a bluetooth serial app and send stuff like `kp 60`, `kd 0.3`, `base 50`, `go`, `stop`, `cal`.
+## Problems I had
+- One sensor (D1) cracked, so I made a 7 sensor code and later got a new IR array.
+- The ball caster is too tall and it tilts the sensor, so I need a shorter one.
 
 ## Progress
--  Parts bought
--  Perfboard soldered
--  Motors working
--  First test on track
--  Soldering new IR sensor
--  PID tuning (still doing)
-- Will see later if I wanna do it PCB
-- Speed is never enough will definitely make it faster.
+- [x] Parts bought
+- [x] Perfboard soldered
+- [x] Motors working
+- [x] First test on track
+- [x] New IR sensor
+- [ ] Shorter ball caster
+- [ ] Following the full line properly (still tuning PID)
+- [ ] Maybe a real PCB
+- [ ] Make it faster
