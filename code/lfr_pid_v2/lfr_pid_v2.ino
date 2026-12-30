@@ -1,7 +1,7 @@
 // LFR PID code v2
 // ESP32 + analog IR sensor array (8 sensors) + TB6612FNG + 2S lipo
-// pins are the same as LFR_Parts_and_Connections.pdf, except sensor D8 is on D34
-// because D21 cant read analog
+// pins are the same as LFR_Parts_and_Connections.pdf
+// sensor D8 is on D34 because D21 cant read analog
 //
 // how to use:
 // 1. turn on, LED blinks for 5 sec -> sweep the sensor over the black line and white

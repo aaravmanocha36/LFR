@@ -1,7 +1,7 @@
 # Line Following Robot (LFR)
 
 Disclamer- Ai usage-
-So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv, the wiring diagram, the gerber files and to help with the Readme file but other things like hardware, imges obvously, 3d cad designing for imaging , soldering, wiring connections, debugging and much more designing for imaging is done by me.
+So i used AI to decide which parts should i use for lfr. I also used Ai to make BOM.csv, the pdfs in docs, the wiring diagram, the gerber files and to help with the Readme file but other things like hardware, imges obvously, 3d cad designing for imaging , soldering, wiring connections, debugging and much more designing for imaging is done by me.
 
 A small robot that follows a black line on a white track. I am 15 and I am building it for a competition called Technoxian, so I want it to be really fast.
 
@@ -28,13 +28,13 @@ Total cost was around Rs 3205. Links are in [BOM.csv](BOM.csv).
 | Part | Qty | Price (Rs) |
 |---|---|---|
 | ESP32 30 pin board | 1 | 425 |
-| 8 sensor IR array | 1 | 250 |
+| 8 sensor analog IR array | 1 | 250 |
 | N20 motor 6V 500rpm | 2 | 450 |
 | N20 brackets | 2 | 80 |
 | N20 wheels | 2 | 150 |
 | TB6612FNG motor driver | 1 | 200 |
 | Mini-360 buck converter | 1 | 100 |
-| 2S 7.4V lipo | 1 | 1000 |
+| 2S 7.4V 850mAh 30C lipo (Pro-Range) | 1 | 1000 |
 | Ball caster | 1 | 50 |
 | Perfboard (about 9 x 15 cm) | 1 | 300 |
 | Switch, screws, wires, headers | 1 set | 200 |
@@ -60,7 +60,7 @@ Total cost was around Rs 3205. Links are in [BOM.csv](BOM.csv).
 3. Fix the sensor array in front, close to the floor and not tilted.
 4. Do the wiring from the table above and check for shorts before connecting the battery.
 
-There is more detail in the pdfs in [docs/](docs/).
+The parts and connections are also in a pdf in [docs/](docs/).
 
 ## How to run it
 1. Install the Arduino IDE and add the ESP32 board package. No extra libraries are needed.
@@ -73,8 +73,8 @@ To tune it from a phone, connect to "LFR-PID" in a bluetooth serial app and send
 
 ## Whats in here
 - `code/` - `lfr_pid_v2` is the newest one, the others are older versions and tests
-- `docs/` - build guide, parts and connections pdf
-- `pcb/` - my kicad project and gerber files (not ordered yet)
+- `docs/` - parts and connections pdf, parts list
+- `pcb/` - gerber files for a square pcb and a robot shaped one (not ordered yet)
 - `3d/` - stl file
 - `images/` and `videos/` - photos, motor tests, first track test and a timelapse
 
